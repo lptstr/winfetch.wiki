@@ -5,3 +5,7 @@
 - **Usage**
     - [Basic Usage](https://github.com/lptstr/winfetch/wiki/Basic-Usage)
     - [Configuration](https://github.com/lptstr/winfetch/wiki/Configuration)
+- **Other**
+    - [Screenshots](https://github.com/lptstr/winfetch/wiki/Screenshots)
+    - [Winfetch Logos](https://github.com/lptstr/winfetch/wiki/Winfetch-Logos)
+    - [Winfetch License](https://github.com/lptstr/winfetch/wiki/Winfetch-License)
