@@ -1,5 +1,6 @@
 ## Contents
-- [Scoop](#scoop)
+- **Package manager**
+    - [Scoop](#scoop)
 - [Manual](#manual)
 
 ### Scoop
