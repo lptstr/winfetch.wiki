@@ -8,21 +8,29 @@ winfetch -genconf
 The default configuration looks like this:
 ```powershell
 # ===== WINFETCH CONFIGURATION =====
-# Add a '#' to any of the lines in 
-# this file to enable their output.
-# $show_os                  = $false
-# $show_computer            = $false
-# $show_uptime              = $false
-# $show_cpu                 = $false
-# $show_gpu                 = $false
-# $show_memory              = $false
-# $show_disk                = $false
-# $show_pkgs                = $false
-$show_pwsh                = $false
-$show_pkgmngr             = $false
+
+# Remove the '#' from any of the lines in
+# this file to **enable** their output.
+
+@(
+    'None'
+    'Show_Title'
+    'Show_Dashes'
+    'Show_OS'
+    'Show_Computer'
+    'Show_Uptime'
+    'Show_CPU'
+    'Show_GPU'
+    'Show_Memory'
+    'Show_Pkgs'    
+#    'Show_Terminal'
+#    'Show_Disk'
+#    'Show_Pwsh'
+) -join ','
 ```
-To disable an information field, just remove the # from that line:
+
+To disable an information field, just add the `#` from that line:
 ```powershell
-$show_os = $false			# DISABLED
-# $show_os = $false			# ENABLED!
+  'Show_Pkgs'           # ENABLED!
+# 'Show_Terminal'		# DISABLED
 ```
