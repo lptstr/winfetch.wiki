@@ -5,7 +5,7 @@
 
 ### Scoop
 The official way to install Winfetch is with [Scoop](https://scoop.sh):
-- Make sure that you have the `extras` bucket installed:
+- Ensure that the `extras` bucket is installed:
   ```
   $ scoop bucket list
   main
@@ -16,9 +16,6 @@ The official way to install Winfetch is with [Scoop](https://scoop.sh):
 - Install the `winfetch` package:
   ```
   $ scoop install winfetch
-  ```
-  You should output like this:
-  ```
   Installing 'winfetch' (1.0.0) [64bit]
   Loading v1.0.0 from cache
   Checking hash of v1.0.0 ... ok.
@@ -29,7 +26,7 @@ The official way to install Winfetch is with [Scoop](https://scoop.sh):
   ```
 
 ### Manual
-For people who are somehow allergic to package managers.
+For people who are allergic to package managers.
 
 **NOTE**: By not installing Winfetch via a package manager, you will not be able to automatically update Winfetch. Each time a new version is released, you will have to go through these steps again.
 
@@ -37,7 +34,7 @@ First, clone this repository:
 ```
 $ git clone git@github.com:lptstr/winfetch.git winfetch
 ```
-Then, reset the repository to the latest release:
+Reset the repository to the latest release:
 ```
 $ cd winfetch
 $ git reset --hard v0.0.0
