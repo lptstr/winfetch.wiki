@@ -19,4 +19,3 @@ llllllllllllll  lllllllllllllllllll
                        ````''*::cll
                                  ``
 ```
-###### DISCLAIMER: the *actual* output of Winfetch looks nothing like the above.
