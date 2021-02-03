@@ -7,6 +7,7 @@
 The official way to install Winfetch is with [Scoop](https://scoop.sh):
 - Ensure that the `extras` bucket is installed:
   ```
+  $ scoop bucket add extras
   $ scoop bucket list
   main
   java
