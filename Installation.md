@@ -31,6 +31,8 @@ For people who are allergic to package managers.
 
 **NOTE**: By not installing Winfetch via a package manager, you will not be able to automatically update Winfetch. Each time a new version is released, you will have to go through these steps again.
 
+#### Using `git`
+
 First, clone this repository:
 ```
 $ git clone git@github.com:lptstr/winfetch.git winfetch
@@ -43,4 +45,20 @@ $ git reset --hard v0.0.0
 Then, move the `src/winfetch.ps1` file to somewhere on your PATH:
 ```
 $ mv .\src\winfetch.ps1 ~\bin\
+```
+
+#### Using `powershell`
+
+To download the script directly use:
+```pwsh
+# download development version
+Invoke-WebRequest "https://raw.githubusercontent.com/lptstr/winfetch/master/src/posh-winfetch.ps1" -OutFile winfetch.ps1
+
+# download a specific version
+Invoke-WebRequest "https://raw.githubusercontent.com/lptstr/winfetch/v2.0.0/src/posh-winfetch.ps1" -OutFile winfetch.ps1
+```
+
+To execute winfetch directly without saving the file to disk use:
+```pwsh
+Invoke-WebRequest "https://raw.githubusercontent.com/lptstr/winfetch/master/src/posh-winfetch.ps1" | Invoke-Expression
 ```
