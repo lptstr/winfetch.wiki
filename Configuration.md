@@ -1,36 +1,85 @@
 ### Basic configuration
-As of version v1.0.0, WinFetch supports custom configuration. Configuration is stored at `$env:XDG_CONFIG_HOME/winfetch/config` (or `~/.config/winfetch/config`).
+The configuration is stored at `~/.config/winfetch/config.ps1` (or `$env:XDG_CONFIG_HOME/winfetch/config.ps1`).
 
 To generate a default configuration that you can build on, just run:
-```
+```pwsh
 winfetch -genconf
 ```
-The default configuration looks like this:
+
+The [default configuration](https://github.com/lptstr/winfetch/blob/master/lib/config.ps1) looks like this:
+
 ```powershell
 # ===== WINFETCH CONFIGURATION =====
 
+# $image = "~/winfetch.png"
+# $noimage = $true
+
+# Add a custom info line
+# function info_custom_time {
+#     return @{
+#         title = "Time"
+#         content = (Get-Date)
+#     }
+# }
+
+# Configure which disks are shown
+# $ShowDisks = @("C:", "D:")
+# Show all available disks
+# $ShowDisks = @("*")
+
+
 # Remove the '#' from any of the lines in
-# this file to **enable** their output.
+# the following to **enable** their output.
 
 @(
-    'None'
-    'Show_Title'
-    'Show_Dashes'
-    'Show_OS'
-    'Show_Computer'
-    'Show_Uptime'
-    'Show_CPU'
-    'Show_GPU'
-    'Show_Memory'
-    'Show_Pkgs'    
-#    'Show_Terminal'
-#    'Show_Disk'
-#    'Show_Pwsh'
-) -join ','
+    "title"
+    "dashes"
+    "os"
+    "computer"
+    "kernel"
+    "motherboard"
+    # "custom_time"  # use custom info line
+    "uptime"
+    "pkgs"
+    "pwsh"
+    "resolution"
+    "terminal"
+    "cpu"
+    "gpu"
+    "memory"
+    "disk"
+    # "battery"
+    # "local_ip"
+    # "public_ip"
+    "blank"
+    "colorbar"
+)
 ```
 
-To disable an information field, just add the `#` from that line:
-```powershell
-  'Show_Pkgs'           # ENABLED!
-# 'Show_Terminal'		# DISABLED
+To disable an information field, just add a `#` in front of that line:
+```pwsh
+  "disk"              # ENABLED
+# "battery"	      # DISABLED
+```
+
+### Custom info segments
+You can add custom info segments to your winfetch config, which you can use to provide new info or to modify the output of built-in segments.
+
+To do this create a function prefixed with `info_`, this function should return a hashtable with a `title` and `content` property. Info functions can return multiple info lines by returning an array of hashtables (see the built-in `info_disk` function). Finally, add the function name without the `info_` prefix to the segment list as shown in the example below.
+
+```pwsh
+function info_custom_time {
+    return @{
+        title = "Time"
+        content = (Get-Date)
+    }
+}
+
+@(
+    ...
+    "motherboard"
+    "custom_time"  # use custom info line
+    "uptime"
+    ...
+)
 ```
