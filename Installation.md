@@ -35,16 +35,16 @@ For people who are allergic to package managers.
 
 First, clone this repository:
 ```
-$ git clone git@github.com:lptstr/winfetch.git winfetch
+$ git clone git@github.com:lptstr/winfetch.git
 ```
 Reset the repository to the latest release:
 ```
 $ cd winfetch
 $ git reset --hard v0.0.0
 ```
-Then, move the `src/winfetch.ps1` file to somewhere on your PATH:
+Then, move the `winfetch.ps1` file to somewhere on your PATH:
 ```
-$ mv .\src\winfetch.ps1 ~\bin\
+$ mv .\winfetch.ps1 ~\.local\bin\
 ```
 
 #### Using `powershell`
@@ -52,13 +52,13 @@ $ mv .\src\winfetch.ps1 ~\bin\
 To download the script directly use:
 ```pwsh
 # download development version
-Invoke-WebRequest "https://raw.githubusercontent.com/lptstr/winfetch/master/src/posh-winfetch.ps1" -OutFile winfetch.ps1
+Invoke-WebRequest "https://raw.githubusercontent.com/lptstr/winfetch/master/winfetch.ps1" -OutFile ~\.local\bin\winfetch.ps1 -UseBasicParsing
 
 # download a specific version
-Invoke-WebRequest "https://raw.githubusercontent.com/lptstr/winfetch/v2.0.0/src/posh-winfetch.ps1" -OutFile winfetch.ps1
+Invoke-WebRequest "https://raw.githubusercontent.com/lptstr/winfetch/v2.0.0/winfetch.ps1" -OutFile ~\.local\bin\winfetch.ps1 -UseBasicParsing
 ```
 
 To execute winfetch directly without saving the file to disk use:
 ```pwsh
-Invoke-WebRequest "https://raw.githubusercontent.com/lptstr/winfetch/master/src/posh-winfetch.ps1" | Invoke-Expression
+Invoke-WebRequest "https://raw.githubusercontent.com/lptstr/winfetch/master/winfetch.ps1" -UseBasicParsing | Invoke-Expression
 ```
