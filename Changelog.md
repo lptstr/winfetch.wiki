@@ -1,3 +1,4 @@
+_More detailed changes can also be viewed on the [Releases](https://github.com/lptstr/winfetch/releases) page._
 
 - `[+]` = added feature
 - `[-]` = removed feature
