@@ -1,4 +1,4 @@
-# Changelog
+
 - `[+]` = added feature
 - `[-]` = removed feature
 - `[*]` = fixed issue
