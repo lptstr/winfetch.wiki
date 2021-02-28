@@ -1,21 +1,10 @@
 For basic usage, just run `winfetch`:
-```
-$ winfetch
-                    ....,,:;+ccllll   billg@MSDOS4
-      ...,,+:;  cllllllllllllllllll   ------------
-,cclllllllllll  lllllllllllllllllll   OS: Windows 10.0.17134
-llllllllllllll  lllllllllllllllllll   Host: Blah Blaspire 2-12-1-8 BLA-HBLA
-llllllllllllll  lllllllllllllllllll   Package Managers: Scoop & Chocolatey
-llllllllllllll  lllllllllllllllllll   Packages: 512 pkgs of bloat installed
-llllllllllllll  lllllllllllllllllll   Uptime: 30 days 7 hours 2 minutes
-                                      CPU: Intel(R) Core(TM) i2-8130U CPU @ 2048GHz
-llllllllllllll  lllllllllllllllllll   GPU: Intel(R) UHD Graphics 620
-llllllllllllll  lllllllllllllllllll   Memory: 1024KiB / 16384KiB
-llllllllllllll  lllllllllllllllllll   Disk: 128MiB / 1024MiB (Windows)
-llllllllllllll  lllllllllllllllllll
-llllllllllllll  lllllllllllllllllll
-`'ccllllllllll  lllllllllllllllllll
-      `' \\*::  :ccllllllllllllllll
-                       ````''*::cll
-                                 ``
-```
+
+![wt](https://user-images.githubusercontent.com/46838874/109414247-f75e1600-79d7-11eb-90ea-d28d417b1654.png)
+
+![conhost](https://user-images.githubusercontent.com/46838874/109414338-620f5180-79d8-11eb-8b73-e360a7913659.png)
+
+##### Legacy
+
+![xp](https://user-images.githubusercontent.com/46838874/109414370-83703d80-79d8-11eb-8bc1-7cece442da11.png)
+
