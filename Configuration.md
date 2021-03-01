@@ -1,7 +1,9 @@
 ### Basic configuration
 The configuration is stored at `~/.config/winfetch/config.ps1` (or `$env:XDG_CONFIG_HOME/winfetch/config.ps1`).
 
-To generate a default configuration that you can build on, just run:
+It can be overridden by using the `-configpath` parameter or the `WINFETCH_CONFIG_PATH` environment variable.
+
+The default configuration is generated automatically if your config doesn't exist, however, you can also reset your configuration back to default by using:
 ```pwsh
 winfetch -genconf
 ```
