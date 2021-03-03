@@ -1,9 +1,12 @@
 ## Contents
 - **Package manager**
     - [Scoop](#scoop)
+    - [PSGallery](#psgallery)
 - [Manual](#manual)
 
-### Scoop
+### Package manager
+
+#### Scoop
 The official way to install Winfetch is with [Scoop](https://scoop.sh):
 - Ensure that the `extras` bucket is installed:
   ```
@@ -25,6 +28,16 @@ The official way to install Winfetch is with [Scoop](https://scoop.sh):
   Creating shim for 'winfetch'.
   'winfetch' (1.0.0) was installed successfully!
   ```
+
+#### PSGallery
+This is an unofficial (and possibly temporary) way to install Winfetch, using [PowerShell Gallery](https://www.powershellgallery.com/):
+
+```powershell
+Install-Script -Name pwshfetch-test-1
+Set-Alias winfetch pwshfetch-test-1    # Put this in $PROFILE
+```
+
+It is recommended to add the second line to the respective `$PROFILE`, to make calling Winfetch easier.
 
 ### Manual
 For people who are allergic to package managers.
@@ -65,9 +78,9 @@ Invoke-WebRequest "https://raw.githubusercontent.com/lptstr/winfetch/master/winf
 
 ---
 
-##### Legacy systems
+#### Legacy systems
 
-Run this command in `cmd.exe` to download the batch file:
+Run this command in `cmd.exe` to download the batch file (for systems that can't run PowerShell 5+):
 
 ```batch
 bitsadmin /transfer winfetchjob /download /priority foreground "https://raw.githubusercontent.com/lptstr/winfetch/legacy/winfetch.bat" "C:\your\path\here\winfetch.bat"
