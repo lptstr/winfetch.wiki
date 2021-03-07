@@ -8,7 +8,7 @@ The default configuration is generated automatically if your config doesn't exis
 winfetch -genconf
 ```
 
-The [default configuration](https://github.com/lptstr/winfetch/blob/master/winfetch.ps1#L205) looks like this:
+The [default configuration](https://github.com/lptstr/winfetch/blob/v2.0.0/winfetch.ps1#L205) looks like this:
 
 ```powershell
 # ===== WINFETCH CONFIGURATION =====
