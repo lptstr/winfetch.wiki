@@ -8,4 +8,3 @@
 - **Other**
     - [Benchmarks](https://github.com/lptstr/winfetch/wiki/Winfetch-vs-Neofetch)
     - [Winfetch Logos](https://github.com/lptstr/winfetch/wiki/Winfetch-Logos)
-    - [Winfetch License](https://github.com/lptstr/winfetch/wiki/Winfetch-License)
