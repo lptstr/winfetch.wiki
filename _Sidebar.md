@@ -7,4 +7,3 @@
     - [Configuration](https://github.com/lptstr/winfetch/wiki/Configuration)
 - **Other**
     - [Benchmarks](https://github.com/lptstr/winfetch/wiki/Winfetch-vs-Neofetch)
-    - [Winfetch Logos](https://github.com/lptstr/winfetch/wiki/Winfetch-Logos)
