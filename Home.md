@@ -1,6 +1,3 @@
-Welcome to the winfetch wiki!
-
-## Contents
 - **[Home](https://github.com/lptstr/winfetch/wiki)**
 - **Getting Started**
     - [Dependencies](https://github.com/lptstr/winfetch/wiki/Dependencies)
@@ -10,4 +7,3 @@ Welcome to the winfetch wiki!
     - [Configuration](https://github.com/lptstr/winfetch/wiki/Configuration)
 - **Other**
     - [Benchmarks](https://github.com/lptstr/winfetch/wiki/Winfetch-vs-Neofetch)
-    - [Winfetch Logos](https://github.com/lptstr/winfetch/wiki/Winfetch-Logos)
