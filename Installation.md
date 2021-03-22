@@ -15,7 +15,7 @@ It is also recommended to add the second line to the respective PowerShell `$PRO
 > Install-Script -Name pwshfetch-test-1
 > Set-Alias winfetch pwshfetch-test-1    # Put this in $PROFILE
 ```
-Note: The package name is currently temporary. It will be updated in due time.
+Note: The package name is currently temporary. It will be updated to `lptstr-winfetch` in due time.
 
 #### Scoop
 Winfetch can be installed with [Scoop](https://scoop.sh). Ensure that the `extras` bucket is installed:
