@@ -1,48 +1,39 @@
 ## Contents
 - **Package manager**
-    - [Scoop](#scoop)
     - [PSGallery](#psgallery)
+    - [Scoop](#scoop)
+    - [Chocolatey](#chocolatey)
 - [Manual](#manual)
 
 ### Package manager
 
-#### Scoop
-The official way to install Winfetch is with [Scoop](https://scoop.sh):
-- Ensure that the `extras` bucket is installed:
-  ```
-  $ scoop bucket add extras
-  $ scoop bucket list
-  main
-  java
-  ...
-  extras
-  ```
-- Install the `winfetch` package:
-  ```
-  $ scoop install winfetch
-  Installing 'winfetch' (1.0.0) [64bit]
-  Loading v1.0.0 from cache
-  Checking hash of v1.0.0 ... ok.
-  Extracting dl.7z ... done.
-  Linking ~\scoop\apps\winfetch\current => ~\scoop\apps\winfetch\1.0.0
-  Creating shim for 'winfetch'.
-  'winfetch' (1.0.0) was installed successfully!
-  ```
-
 #### PSGallery
-This is an unofficial (and possibly temporary) way to install Winfetch, using [PowerShell Gallery](https://www.powershellgallery.com/):
+This is the recommended way to install Winfetch, using [PowerShell Gallery](https://www.powershellgallery.com/) - it offers the fastest execution speed and allows tab-completion of arguments.
+It is also recommended to add the second line to the respective PowerShell `$PROFILE`, to make calling Winfetch easier.
 
 ```powershell
-Install-Script -Name pwshfetch-test-1
-Set-Alias winfetch pwshfetch-test-1    # Put this in $PROFILE
+> Install-Script -Name pwshfetch-test-1
+> Set-Alias winfetch pwshfetch-test-1    # Put this in $PROFILE
+```
+Note: The package name is currently temporary. It will be updated in due time.
+
+#### Scoop
+Winfetch can be installed with [Scoop](https://scoop.sh). Ensure that the `extras` bucket is installed:
+```
+> scoop bucket add extras
+> scoop install winfetch
 ```
 
-It is recommended to add the second line to the respective `$PROFILE`, to make calling Winfetch easier.
+#### Chocolatey
+Winfetch can be installed with [Chocolatey](https://chocolatey.org):
+```
+> choco install winfetch -y
+```
 
 ### Manual
 For people who are allergic to package managers.
 
-**NOTE**: By not installing Winfetch via a package manager, you will not be able to automatically update Winfetch. Each time a new version is released, you will have to go through these steps again.
+Note: By not installing Winfetch via a package manager, you will not be able to automatically update Winfetch. Each time a new version is released, you will have to go through these steps again.
 
 #### Using `git`
 
