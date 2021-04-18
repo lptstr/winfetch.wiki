@@ -1,5 +1,5 @@
 ### Basic configuration
-The configuration is stored at `~/.config/winfetch/config.ps1` (or `$env:XDG_CONFIG_HOME/winfetch/config.ps1`).
+The configuration is stored at `~/.config/winfetch/config.ps1` (or `$env:USERPROFILE/.config/winfetch/config.ps1`).
 
 It can be overridden by using the `-configpath` parameter or the `WINFETCH_CONFIG_PATH` environment variable.
 
@@ -16,6 +16,15 @@ The [default configuration](https://github.com/lptstr/winfetch/blob/v2.0.0/winfe
 # $image = "~/winfetch.png"
 # $noimage = $true
 
+# Switch the default Windows logo
+# $switchlogo = $true
+
+# Make the logo blink
+# $blink = $true
+
+# Display all built-in info segments.
+# $all = $true
+
 # Add a custom info line
 # function info_custom_time {
 #     return @{
@@ -29,10 +38,22 @@ The [default configuration](https://github.com/lptstr/winfetch/blob/v2.0.0/winfe
 # Show all available disks
 # $ShowDisks = @("*")
 
+# Configure which package managers are shown
+# disabling unused ones will improve speed
+# $ShowPkgs = @("scoop", "choco")
+
+# Configure how to show info for levels
+# Default is for text only.
+# 'bar' is for bar only.
+# 'textbar' is for text + bar.
+# 'bartext' is for bar + text.
+# $cpustyle = 'bar'
+# $memorystyle = 'textbar'
+# $diskstyle = 'bartext'
+# $batterystyle = 'bartext'
 
 # Remove the '#' from any of the lines in
 # the following to **enable** their output.
-
 @(
     "title"
     "dashes"
@@ -46,16 +67,21 @@ The [default configuration](https://github.com/lptstr/winfetch/blob/v2.0.0/winfe
     "pwsh"
     "resolution"
     "terminal"
+    # "theme"
     "cpu"
     "gpu"
+    # "cpu_usage"  # takes some time
     "memory"
     "disk"
     # "battery"
+    # "locale"
+    # "weather"
     # "local_ip"
     # "public_ip"
     "blank"
     "colorbar"
 )
+
 ```
 
 To disable an information field, just add a `#` in front of that line:
