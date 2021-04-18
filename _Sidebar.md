@@ -1,9 +1,4 @@
 - **[Home](https://github.com/lptstr/winfetch/wiki)**
-- **Getting Started**
-    - [Dependencies](https://github.com/lptstr/winfetch/wiki/Dependencies)
-    - [Installation](https://github.com/lptstr/winfetch/wiki/Installation)
-- **Usage**
-    - [Basic Usage](https://github.com/lptstr/winfetch/wiki/Basic-Usage)
-    - [Configuration](https://github.com/lptstr/winfetch/wiki/Configuration)
-- **Other**
-    - [Benchmarks](https://github.com/lptstr/winfetch/wiki/Winfetch-vs-Neofetch)
+- **[Installation](https://github.com/lptstr/winfetch/wiki/Installation)**
+- **[Configuration](https://github.com/lptstr/winfetch/wiki/Configuration)**
+- **[Benchmarks](https://github.com/lptstr/winfetch/wiki/Winfetch-vs-Neofetch)**
