@@ -76,9 +76,3 @@ Run this command in `cmd.exe` to download the batch file (for systems that can't
 ```batch
 bitsadmin /transfer winfetchjob /download /priority foreground "https://raw.githubusercontent.com/lptstr/winfetch/legacy/winfetch.bat" "C:\your\path\here\winfetch.bat"
 ```
-
-Optionally, to enable colors in output, download the `colous` binary too:
-
-```batch
-bitsadmin /transfer colousjob /download /priority foreground "https://raw.githubusercontent.com/lptstr/winfetch/legacy/colous.exe" "C:\your\path\here\colous.exe"
-```
