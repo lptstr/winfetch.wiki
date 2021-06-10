@@ -1,4 +1,0 @@
-- **[Home](https://github.com/lptstr/winfetch/wiki)**
-- **[Installation](https://github.com/lptstr/winfetch/wiki/Installation)**
-- **[Configuration](https://github.com/lptstr/winfetch/wiki/Configuration)**
-- **[Benchmarks](https://github.com/lptstr/winfetch/wiki/Winfetch-vs-Neofetch)**
