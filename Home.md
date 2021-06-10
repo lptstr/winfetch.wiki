@@ -12,5 +12,5 @@ Here's an example of using an image as logo:
 
 ##### Legacy
 
-![xp](https://user-images.githubusercontent.com/46838874/109414370-83703d80-79d8-11eb-8bc1-7cece442da11.png)
+![xp](https://user-images.githubusercontent.com/46838874/121505388-6946f200-ca00-11eb-8443-44271d7ed274.png)
 
