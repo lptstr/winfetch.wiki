@@ -42,6 +42,17 @@ The [default configuration](https://github.com/lptstr/winfetch/blob/v2.0.0/winfe
 # disabling unused ones will improve speed
 # $ShowPkgs = @("scoop", "choco")
 
+# Use the following option to specify custom package managers.
+# Create a function with that name as suffix, and which returns
+# the number of packages. Two examples are shown here:
+# $CustomPkgs = @("cargo", "just-install")
+# function info_pkg_cargo {
+#     return (cargo install --list | Where-Object {$_ -like "*:" }).Length
+# }
+# function info_pkg_just-install {
+#     return (just-install list).Length
+# }
+
 # Configure how to show info for levels
 # Default is for text only.
 # 'bar' is for bar only.
@@ -110,4 +121,16 @@ function info_custom_time {
     "uptime"
     ...
 )
+```
+
+### Custom package managers
+Winfetch allows you to show packages from any package manager you want; you just have to create a small function that returns the count. Use the `$CustomPkgs` array to add names of package managers, and create a function called `info_pkgs_<name>`, where name is the same name you added in the `$CustomPkgs` array (remove the angled brackets) in the config file.
+
+An example is shown below:
+
+```pwsh
+$CustomPkgs = @("cargo")
+function info_pkg_cargo {
+    return (cargo install --list | Where-Object {$_ -like "*:" }).Length
+}
 ```
