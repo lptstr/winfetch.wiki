@@ -18,9 +18,8 @@ It is also recommended to add the second line to the respective PowerShell `$PRO
 Note: The package name is currently temporary. It will be updated to `lptstr-winfetch` in due time.
 
 #### Scoop
-Winfetch can be installed with [Scoop](https://scoop.sh). Ensure that the `extras` bucket is installed:
+Winfetch can be installed with [Scoop](https://scoop.sh):
 ```
-> scoop bucket add extras
 > scoop install winfetch
 ```
 
