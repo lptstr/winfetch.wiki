@@ -63,7 +63,7 @@ Invoke-WebRequest "https://raw.githubusercontent.com/kiedtl/winfetch/v2.0.0/winf
 
 To execute winfetch directly without saving the file to disk use:
 ```pwsh
-Invoke-WebRequest "https://raw.githubusercontent.com/kiedtl/winfetch/master/winfetch.ps1" -UseBasicParsing | Invoke-Expression
+(Invoke-WebRequest "https://raw.githubusercontent.com/kiedtl/winfetch/master/winfetch.ps1" -UseBasicParsing).Content.Remove(0,1) | Invoke-Expression
 ```
 
 ---
