@@ -8,7 +8,7 @@ The default configuration is generated automatically if your config doesn't exis
 winfetch -genconf
 ```
 
-The [default configuration](https://github.com/lptstr/winfetch/blob/v2.3.0/winfetch.ps1#L249) looks like this:
+The [default configuration](https://github.com/kiedtl/winfetch/blob/v2.4.1/winfetch.ps1#L106) looks like this:
 
 ```powershell
 # ===== WINFETCH CONFIGURATION =====
@@ -16,8 +16,14 @@ The [default configuration](https://github.com/lptstr/winfetch/blob/v2.3.0/winfe
 # $image = "~/winfetch.png"
 # $noimage = $true
 
-# Switch the default Windows logo
-# $switchlogo = $true
+# Display image using ASCII characters
+# $ascii = $true
+
+# Set the version of Windows to derive the logo from.
+# $logo = "Windows 10"
+
+# Specify width for image/logo
+# $imgwidth = 40
 
 # Make the logo blink
 # $blink = $true
@@ -40,7 +46,7 @@ The [default configuration](https://github.com/lptstr/winfetch/blob/v2.3.0/winfe
 
 # Configure which package managers are shown
 # disabling unused ones will improve speed
-# $ShowPkgs = @("scoop", "choco")
+# $ShowPkgs = @("winget", "scoop", "choco")
 
 # Use the following option to specify custom package managers.
 # Create a function with that name as suffix, and which returns
@@ -63,8 +69,10 @@ The [default configuration](https://github.com/lptstr/winfetch/blob/v2.3.0/winfe
 # $diskstyle = 'bartext'
 # $batterystyle = 'bartext'
 
+
 # Remove the '#' from any of the lines in
 # the following to **enable** their output.
+
 @(
     "title"
     "dashes"
@@ -74,6 +82,7 @@ The [default configuration](https://github.com/lptstr/winfetch/blob/v2.3.0/winfe
     "motherboard"
     # "custom_time"  # use custom info line
     "uptime"
+    # "ps_pkgs"  # takes some time
     "pkgs"
     "pwsh"
     "resolution"
