@@ -9,13 +9,10 @@
 
 #### PSGallery
 This is the recommended way to install Winfetch, using [PowerShell Gallery](https://www.powershellgallery.com/) - it offers the fastest execution speed and allows tab-completion of arguments.
-It is also recommended to add the second line to the respective PowerShell `$PROFILE`, to make calling Winfetch easier.
 
 ```powershell
-> Install-Script -Name pwshfetch-test-1
-> Set-Alias winfetch pwshfetch-test-1    # Put this in $PROFILE
+> Install-Script winfetch
 ```
-Note: The package name is currently temporary. It will be updated to `kiedtl-winfetch` in due time.
 
 #### Scoop
 Winfetch can be installed with [Scoop](https://scoop.sh):
@@ -38,7 +35,7 @@ Note: By not installing Winfetch via a package manager, you will not be able to 
 
 First, clone this repository:
 ```
-$ git clone git@github.com:kiedtl/winfetch.git
+$ git clone git@github.com:lptstr/winfetch.git
 ```
 Reset the repository to the latest release:
 ```
@@ -55,15 +52,15 @@ $ mv .\winfetch.ps1 ~\.local\bin\
 To download the script directly use:
 ```pwsh
 # download development version
-Invoke-WebRequest "https://raw.githubusercontent.com/kiedtl/winfetch/master/winfetch.ps1" -OutFile ~\.local\bin\winfetch.ps1 -UseBasicParsing
+Invoke-WebRequest "https://raw.githubusercontent.com/lptstr/winfetch/master/winfetch.ps1" -OutFile ~\.local\bin\winfetch.ps1 -UseBasicParsing
 
 # download a specific version
-Invoke-WebRequest "https://raw.githubusercontent.com/kiedtl/winfetch/v2.0.0/winfetch.ps1" -OutFile ~\.local\bin\winfetch.ps1 -UseBasicParsing
+Invoke-WebRequest "https://raw.githubusercontent.com/lptstr/winfetch/v2.0.0/winfetch.ps1" -OutFile ~\.local\bin\winfetch.ps1 -UseBasicParsing
 ```
 
 To execute winfetch directly without saving the file to disk use:
 ```pwsh
-(Invoke-WebRequest "https://raw.githubusercontent.com/kiedtl/winfetch/master/winfetch.ps1" -UseBasicParsing).Content.Remove(0,1) | Invoke-Expression
+(Invoke-WebRequest "https://raw.githubusercontent.com/lptstr/winfetch/master/winfetch.ps1" -UseBasicParsing).Content.Remove(0,1) | Invoke-Expression
 ```
 
 ---
@@ -73,5 +70,5 @@ To execute winfetch directly without saving the file to disk use:
 Run this command in `cmd.exe` to download the batch file (for systems that can't run PowerShell 5+):
 
 ```batch
-bitsadmin /transfer winfetchjob /download /priority foreground "https://raw.githubusercontent.com/kiedtl/winfetch/legacy/winfetch.bat" "C:\your\path\here\winfetch.bat"
+bitsadmin /transfer winfetchjob /download /priority foreground "https://raw.githubusercontent.com/lptstr/winfetch/legacy/winfetch.bat" "C:\your\path\here\winfetch.bat"
 ```
