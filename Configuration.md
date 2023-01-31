@@ -12,16 +12,22 @@ The [default configuration](https://github.com/lptstr/winfetch/blob/v2.5.0/winfe
 
 ```powershell
 # ===== WINFETCH CONFIGURATION =====
+
 # $image = "~/winfetch.png"
 # $noimage = $true
+
 # Display image using ASCII characters
 # $ascii = $true
+
 # Set the version of Windows to derive the logo from.
 # $logo = "Windows 10"
+
 # Specify width for image/logo
 # $imgwidth = 24
+
 # Specify minimum alpha value for image pixels to be visible
 # $alphathreshold = 50
+
 # Custom ASCII Art
 # This should be an array of strings, with positive
 # height and width equal to $imgwidth defined above.
@@ -38,10 +44,13 @@ The [default configuration](https://github.com/lptstr/winfetch/blob/v2.5.0/winfe
 #     "⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⠿⠿⢿⡿⠿⠏⢰⣿⣿⣧⠀⠀ ⠀"
 #     "⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⢿⣿⠟⠀⠀ ⠀"
 # )
+
 # Make the logo blink
 # $blink = $true
+
 # Display all built-in info segments.
 # $all = $true
+
 # Add a custom info line
 # function info_custom_time {
 #     return @{
@@ -49,13 +58,16 @@ The [default configuration](https://github.com/lptstr/winfetch/blob/v2.5.0/winfe
 #         content = (Get-Date)
 #     }
 # }
+
 # Configure which disks are shown
 # $ShowDisks = @("C:", "D:")
 # Show all available disks
 # $ShowDisks = @("*")
+
 # Configure which package managers are shown
 # disabling unused ones will improve speed
 # $ShowPkgs = @("winget", "scoop", "choco")
+
 # Use the following option to specify custom package managers.
 # Create a function with that name as suffix, and which returns
 # the number of packages. Two examples are shown here:
@@ -66,6 +78,7 @@ The [default configuration](https://github.com/lptstr/winfetch/blob/v2.5.0/winfe
 # function info_pkg_just-install {
 #     return (just-install list).Length
 # }
+
 # Configure how to show info for levels
 # Default is for text only.
 # 'bar' is for bar only.
@@ -75,8 +88,11 @@ The [default configuration](https://github.com/lptstr/winfetch/blob/v2.5.0/winfe
 # $memorystyle = 'textbar'
 # $diskstyle = 'bartext'
 # $batterystyle = 'bartext'
+
+
 # Remove the '#' from any of the lines in
 # the following to **enable** their output.
+
 @(
     "title"
     "dashes"
